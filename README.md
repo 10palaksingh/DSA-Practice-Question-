@@ -54,6 +54,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0777-swap-adjacent-in-lr-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0796-rotate-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0796-rotate-string) |
 | [0838-push-dominoes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0838-push-dominoes) |
+| [0844-backspace-string-compare](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0856-score-of-parentheses) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -104,6 +105,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0498-diagonal-traverse](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0498-diagonal-traverse) |
 | [0592-fraction-addition-and-subtraction](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0592-fraction-addition-and-subtraction) |
 | [0640-solve-the-equation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0640-solve-the-equation) |
+| [0844-backspace-string-compare](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0844-backspace-string-compare) |
 | [0885-spiral-matrix-iii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0885-spiral-matrix-iii) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [0999-available-captures-for-rook](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0999-available-captures-for-rook) |
@@ -508,6 +510,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0777-swap-adjacent-in-lr-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0838-push-dominoes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0838-push-dominoes) |
+| [0844-backspace-string-compare](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0986-interval-list-intersections) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -780,6 +783,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0591-tag-validator](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0591-tag-validator) |
 | [0654-maximum-binary-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0678-valid-parenthesis-string) |
+| [0844-backspace-string-compare](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0856-score-of-parentheses) |
 | [0895-maximum-frequency-stack](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0895-maximum-frequency-stack) |
 | [0897-increasing-order-search-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0897-increasing-order-search-tree) |
