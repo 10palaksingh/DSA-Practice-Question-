@@ -1,23 +1,32 @@
 class Solution {
 public:
     bool backspaceCompare(string s, string t) {
-
-        stack<char> Stack_T;
-        stack<char> Stack_S;
-        for (char c : s) 
-        {
-            if (c == '#' && !Stack_S.empty())
-                Stack_S.pop();
-            else if (c != '#')
-                Stack_S.push(c);
+        string st ; 
+        st.reserve(s.size());
+        for(char ch : s){
+            if(ch == '#'){
+                if(!st.empty()){
+                    st.pop_back();
+                }
+                
+            }
+            else{
+                    st.push_back(ch);
+                }
         }
-        for (char c : t) 
-        {
-            if (c == '#' && !Stack_T.empty())
-                Stack_T.pop();
-            else if (c != '#')
-                Stack_T.push(c);
+        string at ;
+        at.reserve(s.size());
+        for(char ah: t){
+            if(ah  == '#'){
+                if(!at.empty()){
+                    at.pop_back();
+                }
+            }
+            else{
+                    at.push_back(ah);
+                }
         }
-        return Stack_S == Stack_T;
+       return st ==at ;
+   
     }
 };
