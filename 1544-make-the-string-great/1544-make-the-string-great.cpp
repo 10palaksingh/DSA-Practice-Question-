@@ -1,0 +1,21 @@
+class Solution {
+    static bool diff(char a , char b){
+        int diff = abs(a-b);
+        return diff == 32  ;
+    }
+public:
+    string makeGood(string s) {
+        string st;
+        st.reserve(s.length());
+        for(char ch: s){
+            if(!st.empty() && diff(st.back(), ch)){
+                st.pop_back();
+            }
+            else{
+                st.push_back(ch);
+            }
+        }
+        return st;
+        
+    }
+};
