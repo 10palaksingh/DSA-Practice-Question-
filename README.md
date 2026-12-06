@@ -456,6 +456,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1995-count-special-quadruplets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1995-count-special-quadruplets) |
 | [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2549-count-distinct-numbers-on-board](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2549-count-distinct-numbers-on-board) |
@@ -550,6 +551,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1267-count-servers-that-communicate](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1306-jump-game-iii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1971-find-if-path-exists-in-graph) |
+| [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2596-check-knight-tour-configuration](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2596-check-knight-tour-configuration) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -613,6 +615,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -1219,14 +1222,17 @@ In this repository i will keep track record of my DSA questions that i have solv
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Path
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 ## Pigeonhole Principle
 |  |
 | ------- |
