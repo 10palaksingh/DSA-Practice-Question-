@@ -504,6 +504,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 ## Two Pointers
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0283-move-zeroes) |
@@ -627,6 +628,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0140-word-break-ii) |
+| [0141-linked-list-cycle](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0142-linked-list-cycle-ii) |
 | [0205-isomorphic-strings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0219-contains-duplicate-ii) |
@@ -1134,6 +1136,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0234-palindrome-linked-list) |
 | [0355-design-twitter](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0355-design-twitter) |
@@ -1187,6 +1190,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0287-find-the-duplicate-number) |
 | [0957-prison-cells-after-n-days](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0957-prison-cells-after-n-days) |
