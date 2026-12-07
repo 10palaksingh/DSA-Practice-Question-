@@ -520,6 +520,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0838-push-dominoes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0838-push-dominoes) |
 | [0844-backspace-string-compare](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0986-interval-list-intersections) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1140,6 +1141,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0445-add-two-numbers-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0445-add-two-numbers-ii) |
 | [0706-design-hashmap](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Binary Indexed Tree
