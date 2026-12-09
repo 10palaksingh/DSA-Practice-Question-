@@ -460,6 +460,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1840-maximum-building-height](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1840-maximum-building-height) |
+| [1854-maximum-population-year](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1854-maximum-population-year) |
 | [1882-process-tasks-using-servers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1882-process-tasks-using-servers) |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
@@ -1035,6 +1036,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0900-rle-iterator](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0900-rle-iterator) |
 | [1090-largest-values-from-labels](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1090-largest-values-from-labels) |
 | [1267-count-servers-that-communicate](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1267-count-servers-that-communicate) |
+| [1854-maximum-population-year](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1854-maximum-population-year) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Bracket Sequences
 |  |
@@ -1090,6 +1092,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1674-minimum-moves-to-make-array-complementary) |
+| [1854-maximum-population-year](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1854-maximum-population-year) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2256-minimum-average-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2483-minimum-penalty-for-a-shop) |
