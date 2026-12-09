@@ -183,6 +183,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1125-smallest-sufficient-team](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1125-smallest-sufficient-team) |
 | [1143-longest-common-subsequence](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1143-longest-common-subsequence) |
 | [1340-jump-game-v](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1340-jump-game-v) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -244,6 +245,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0958-check-completeness-of-a-binary-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -287,6 +289,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1539-kth-missing-positive-number](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1539-kth-missing-positive-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -566,6 +569,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1306-jump-game-iii) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1971-find-if-path-exists-in-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2596-check-knight-tour-configuration](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2596-check-knight-tour-configuration) |
@@ -603,6 +607,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1306-jump-game-iii) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1971-find-if-path-exists-in-graph) |
 | [2596-check-knight-tour-configuration](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2596-check-knight-tour-configuration) |
@@ -943,6 +948,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0895-maximum-frequency-stack](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0895-maximum-frequency-stack) |
 | [0900-rle-iterator](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0900-rle-iterator) |
 | [1352-product-of-the-last-k-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1352-product-of-the-last-k-numbers) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -969,6 +975,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0996-number-of-squareful-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0996-number-of-squareful-arrays) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1125-smallest-sufficient-team](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1125-smallest-sufficient-team) |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -1474,4 +1481,8 @@ In this repository i will keep track record of my DSA questions that i have solv
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1201-ugly-number-iii) |
+## Binary Lifting
+|  |
+| ------- |
+| [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 <!---LeetCode Topics End-->
