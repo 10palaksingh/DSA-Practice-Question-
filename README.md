@@ -198,6 +198,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3489-zero-array-transformation-iv](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3489-zero-array-transformation-iv) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3693-climbing-stairs-ii) |
@@ -497,6 +498,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3452-sum-of-good-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3452-sum-of-good-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
+| [3489-zero-array-transformation-iv](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3489-zero-array-transformation-iv) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
