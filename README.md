@@ -198,6 +198,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2484-count-palindromic-subsequences](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2484-count-palindromic-subsequences) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3489-zero-array-transformation-iv](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3489-zero-array-transformation-iv) |
@@ -496,6 +497,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3161-block-placement-queries](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3161-block-placement-queries) |
+| [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
@@ -808,6 +810,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2579-count-total-number-of-colored-cells](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2579-count-total-number-of-colored-cells) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
+| [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3360-stone-removal-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3360-stone-removal-game) |
@@ -1094,6 +1097,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
+| [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -1118,6 +1122,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2256-minimum-average-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2483-minimum-penalty-for-a-shop) |
+| [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Matrix
