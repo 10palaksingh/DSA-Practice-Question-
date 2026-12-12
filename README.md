@@ -508,6 +508,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3489-zero-array-transformation-iv](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3489-zero-array-transformation-iv) |
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
+| [3495-minimum-operations-to-make-array-elements-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3525-find-x-value-of-array-ii) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
@@ -818,6 +819,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3360-stone-removal-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3492-maximum-containers-on-a-ship](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3492-maximum-containers-on-a-ship) |
+| [3495-minimum-operations-to-make-array-elements-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -1011,6 +1013,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
+| [3495-minimum-operations-to-make-array-elements-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3882-minimum-xor-path-in-a-grid) |
