@@ -200,6 +200,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3489-zero-array-transformation-iv](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3489-zero-array-transformation-iv) |
@@ -502,6 +503,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3285-find-indices-of-stable-mountains](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3285-find-indices-of-stable-mountains) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1018,6 +1020,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3841-palindromic-path-queries-in-a-tree) |
