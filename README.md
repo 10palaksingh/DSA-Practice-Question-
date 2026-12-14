@@ -98,6 +98,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3120-count-the-number-of-special-characters-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3614-process-string-with-special-operations-ii) |
@@ -1072,6 +1073,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2747-count-zero-request-servers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2747-count-zero-request-servers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
 ## Counting
 |  |
 | ------- |
@@ -1148,6 +1150,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2483-minimum-penalty-for-a-shop](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
+| [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Matrix
@@ -1199,6 +1202,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1995-count-special-quadruplets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1995-count-special-quadruplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3886-sum-of-sortable-integers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3886-sum-of-sortable-integers) |
