@@ -508,6 +508,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3288-length-of-the-longest-increasing-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3288-length-of-the-longest-increasing-path) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -737,6 +738,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
@@ -827,6 +829,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3360-stone-removal-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3492-maximum-containers-on-a-ship](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3492-maximum-containers-on-a-ship) |
