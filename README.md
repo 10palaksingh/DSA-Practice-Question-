@@ -514,6 +514,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3446-sort-matrix-by-diagonals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3446-sort-matrix-by-diagonals) |
 | [3452-sum-of-good-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3452-sum-of-good-numbers) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
@@ -926,6 +927,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2747-count-zero-request-servers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2747-count-zero-request-servers) |
 | [3288-length-of-the-longest-increasing-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3288-length-of-the-longest-increasing-path) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3446-sort-matrix-by-diagonals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3446-sort-matrix-by-diagonals) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -1177,6 +1179,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2596-check-knight-tour-configuration](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2596-check-knight-tour-configuration) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3446-sort-matrix-by-diagonals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3446-sort-matrix-by-diagonals) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
