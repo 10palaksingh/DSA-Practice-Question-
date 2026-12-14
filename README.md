@@ -515,6 +515,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3411-maximum-subarray-with-equal-products](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3446-sort-matrix-by-diagonals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3446-sort-matrix-by-diagonals) |
+| [3447-assign-elements-to-groups-with-constraints](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3447-assign-elements-to-groups-with-constraints) |
 | [3452-sum-of-good-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3452-sum-of-good-numbers) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
@@ -742,6 +743,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3120-count-the-number-of-special-characters-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3447-assign-elements-to-groups-with-constraints](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3447-assign-elements-to-groups-with-constraints) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
