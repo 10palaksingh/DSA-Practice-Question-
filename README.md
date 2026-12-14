@@ -194,6 +194,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [1955-count-number-of-special-subsequences](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1955-count-number-of-special-subsequences) |
 | [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2484-count-palindromic-subsequences](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2484-count-palindromic-subsequences) |
@@ -480,6 +481,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
 | [1995-count-special-quadruplets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1995-count-special-quadruplets) |
 | [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2256-minimum-average-difference) |
@@ -1165,6 +1167,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1267-count-servers-that-communicate](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1267-count-servers-that-communicate) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2596-check-knight-tour-configuration](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2596-check-knight-tour-configuration) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3286-find-a-safe-walk-through-a-grid) |
