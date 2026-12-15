@@ -494,6 +494,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2549-count-distinct-numbers-on-board](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2549-count-distinct-numbers-on-board) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2596-check-knight-tour-configuration](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2596-check-knight-tour-configuration) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -738,6 +739,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2295-replace-elements-in-an-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2301-match-substring-after-replacement) |
 | [2549-count-distinct-numbers-on-board](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2549-count-distinct-numbers-on-board) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -1038,6 +1040,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1125-smallest-sufficient-team](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1125-smallest-sufficient-team) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1486-xor-operation-in-an-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1486-xor-operation-in-an-array) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
@@ -1160,6 +1163,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2256-minimum-average-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2483-minimum-penalty-for-a-shop) |
+| [2588-count-the-number-of-beautiful-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
