@@ -306,6 +306,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [3161-block-placement-queries](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3161-block-placement-queries) |
 | [3288-length-of-the-longest-increasing-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3288-length-of-the-longest-increasing-path) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -493,6 +494,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2549-count-distinct-numbers-on-board](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2549-count-distinct-numbers-on-board) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2596-check-knight-tour-configuration](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2596-check-knight-tour-configuration) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
@@ -883,6 +885,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2390-removing-stars-from-a-string) |
 | [2487-remove-nodes-from-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2487-remove-nodes-from-linked-list) |
+| [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
@@ -928,6 +931,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2089-find-target-indices-after-sorting-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2747-count-zero-request-servers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2747-count-zero-request-servers) |
 | [3288-length-of-the-longest-increasing-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3288-length-of-the-longest-increasing-path) |
@@ -971,6 +975,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3689-maximum-total-subarray-value-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3689-maximum-total-subarray-value-i) |
