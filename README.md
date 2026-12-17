@@ -92,6 +92,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2484-count-palindromic-subsequences](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2484-count-palindromic-subsequences) |
+| [2565-subsequence-with-the-minimum-score](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2565-subsequence-with-the-minimum-score) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -308,6 +309,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2565-subsequence-with-the-minimum-score](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2565-subsequence-with-the-minimum-score) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [3161-block-placement-queries](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3161-block-placement-queries) |
 | [3288-length-of-the-longest-increasing-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3288-length-of-the-longest-increasing-path) |
@@ -579,6 +581,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2565-subsequence-with-the-minimum-score](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2565-subsequence-with-the-minimum-score) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
