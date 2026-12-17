@@ -545,6 +545,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3838-weighted-word-mapping](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3934-smallest-unique-subarray) |
@@ -1229,6 +1230,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3886-sum-of-sortable-integers) |
 ## Divide and Conquer
 |  |
