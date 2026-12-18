@@ -209,6 +209,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
 | [3489-zero-array-transformation-iv](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3489-zero-array-transformation-iv) |
 | [3490-count-beautiful-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3490-count-beautiful-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3693-climbing-stairs-ii) |
@@ -531,6 +532,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3489-zero-array-transformation-iv](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3489-zero-array-transformation-iv) |
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3525-find-x-value-of-array-ii) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
@@ -1177,6 +1179,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Matrix
@@ -1585,4 +1588,8 @@ In this repository i will keep track record of my DSA questions that i have solv
 |  |
 | ------- |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
