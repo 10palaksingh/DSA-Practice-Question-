@@ -501,6 +501,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2295-replace-elements-in-an-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2488-count-subarrays-with-median-k](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2488-count-subarrays-with-median-k) |
 | [2542-maximum-subsequence-score](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2542-maximum-subsequence-score) |
 | [2549-count-distinct-numbers-on-board](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2549-count-distinct-numbers-on-board) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -755,6 +756,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1995-count-special-quadruplets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1995-count-special-quadruplets) |
 | [2295-replace-elements-in-an-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2301-match-substring-after-replacement) |
+| [2488-count-subarrays-with-median-k](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2488-count-subarrays-with-median-k) |
 | [2549-count-distinct-numbers-on-board](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2549-count-distinct-numbers-on-board) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -1186,6 +1188,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2256-minimum-average-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2483-minimum-penalty-for-a-shop) |
+| [2488-count-subarrays-with-median-k](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2488-count-subarrays-with-median-k) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3364-minimum-positive-sum-subarray) |
