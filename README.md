@@ -91,6 +91,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2301-match-substring-after-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2409-count-days-spent-together) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2484-count-palindromic-subsequences](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2484-count-palindromic-subsequences) |
@@ -503,6 +504,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2295-replace-elements-in-an-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2488-count-subarrays-with-median-k](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2488-count-subarrays-with-median-k) |
 | [2542-maximum-subsequence-score](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2542-maximum-subsequence-score) |
 | [2549-count-distinct-numbers-on-board](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2549-count-distinct-numbers-on-board) |
