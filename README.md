@@ -127,6 +127,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0999-available-captures-for-rook](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0999-available-captures-for-rook) |
 | [1094-car-pooling](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1094-car-pooling) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
+| [1583-count-unhappy-friends](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1583-count-unhappy-friends) |
 | [1599-maximum-profit-of-operating-a-centennial-wheel](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1599-maximum-profit-of-operating-a-centennial-wheel) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1945-sum-of-digits-of-string-after-convert) |
@@ -476,6 +477,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1539-kth-missing-positive-number](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1539-kth-missing-positive-number) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1583-count-unhappy-friends](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1583-count-unhappy-friends) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1598-crawler-log-folder](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1598-crawler-log-folder) |
 | [1599-maximum-profit-of-operating-a-centennial-wheel](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1599-maximum-profit-of-operating-a-centennial-wheel) |
