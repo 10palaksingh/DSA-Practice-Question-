@@ -105,6 +105,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3838-weighted-word-mapping) |
@@ -776,6 +777,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3447-assign-elements-to-groups-with-constraints](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3447-assign-elements-to-groups-with-constraints) |
 | [3483-unique-3-digit-even-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3934-smallest-unique-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3934-smallest-unique-subarray) |
@@ -965,6 +967,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3288-length-of-the-longest-increasing-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3288-length-of-the-longest-increasing-path) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3446-sort-matrix-by-diagonals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3446-sort-matrix-by-diagonals) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -1008,6 +1011,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3689-maximum-total-subarray-value-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3689-maximum-total-subarray-value-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -1131,6 +1135,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1090-largest-values-from-labels](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1090-largest-values-from-labels) |
 | [1267-count-servers-that-communicate](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1267-count-servers-that-communicate) |
 | [1854-maximum-population-year](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1854-maximum-population-year) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Bracket Sequences
 |  |
