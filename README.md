@@ -74,6 +74,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1544-make-the-string-great](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1544-make-the-string-great) |
 | [1556-thousand-separator](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1556-thousand-separator) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1598-crawler-log-folder](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1598-crawler-log-folder) |
 | [1678-goal-parser-interpretation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1768-merge-strings-alternately) |
@@ -246,6 +247,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0988-smallest-string-starting-from-leaf](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0988-smallest-string-starting-from-leaf) |
 | [0996-number-of-squareful-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0996-number-of-squareful-arrays) |
 | [1096-brace-expansion-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1096-brace-expansion-ii) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Tree
 |  |
@@ -760,6 +762,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1202-smallest-string-with-swaps](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1202-smallest-string-with-swaps) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
