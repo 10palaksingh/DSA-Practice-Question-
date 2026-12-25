@@ -102,6 +102,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -880,6 +881,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2582-pass-the-pillow](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2582-pass-the-pillow) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
@@ -1029,6 +1031,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3689-maximum-total-subarray-value-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3689-maximum-total-subarray-value-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3723-maximize-sum-of-squares-of-digits) |
