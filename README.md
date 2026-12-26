@@ -109,6 +109,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3445-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3445-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3838-weighted-word-mapping) |
@@ -224,6 +225,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3490-count-beautiful-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3490-count-beautiful-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3665-twisted-mirror-path-count](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -796,6 +798,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3842-toggle-light-bulbs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3934-smallest-unique-subarray) |
@@ -1037,6 +1040,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3689-maximum-total-subarray-value-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3689-maximum-total-subarray-value-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3727-maximum-alternating-sum-of-squares) |
