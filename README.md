@@ -116,6 +116,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -149,6 +150,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3614-process-string-with-special-operations-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -903,6 +905,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
