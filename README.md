@@ -571,6 +571,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3689-maximum-total-subarray-value-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3689-maximum-total-subarray-value-i) |
 | [3693-climbing-stairs-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3731-find-missing-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -801,6 +802,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
+| [3731-find-missing-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3842-toggle-light-bulbs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3934-smallest-unique-subarray) |
@@ -999,6 +1001,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3731-find-missing-elements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3886-sum-of-sortable-integers) |
