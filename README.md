@@ -539,6 +539,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3161-block-placement-queries](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3161-block-placement-queries) |
 | [3250-find-the-count-of-monotonic-pairs-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3250-find-the-count-of-monotonic-pairs-i) |
@@ -797,6 +798,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -1000,6 +1002,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2747-count-zero-request-servers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2747-count-zero-request-servers) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3288-length-of-the-longest-increasing-path](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3288-length-of-the-longest-increasing-path) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3446-sort-matrix-by-diagonals](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3446-sort-matrix-by-diagonals) |
