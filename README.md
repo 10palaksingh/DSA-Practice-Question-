@@ -227,6 +227,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3490-count-beautiful-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3490-count-beautiful-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3665-twisted-mirror-path-count](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3693-climbing-stairs-ii) |
@@ -562,6 +563,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3546-equal-sum-grid-partition-i](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -724,6 +726,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [2097-valid-arrangement-of-pairs](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2097-valid-arrangement-of-pairs) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Hash Table
 |  |
 | ------- |
@@ -1116,6 +1119,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 | [3287-find-the-maximum-sequence-value-of-array](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3495-minimum-operations-to-make-array-elements-zero) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -1127,6 +1131,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0996-number-of-squareful-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0996-number-of-squareful-arrays) |
 | [1125-smallest-sufficient-team](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1125-smallest-sufficient-team) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1363,6 +1368,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0207-course-schedule](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0207-course-schedule) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
