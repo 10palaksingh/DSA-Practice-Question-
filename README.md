@@ -201,6 +201,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1025-divisor-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1025-divisor-game) |
 | [1092-shortest-common-supersequence](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1092-shortest-common-supersequence) |
 | [1125-smallest-sufficient-team](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1125-smallest-sufficient-team) |
+| [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
 | [1143-longest-common-subsequence](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1143-longest-common-subsequence) |
 | [1340-jump-game-v](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1340-jump-game-v) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -476,6 +477,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1093-statistics-from-a-large-sample](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1093-statistics-from-a-large-sample) |
 | [1094-car-pooling](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1094-car-pooling) |
 | [1125-smallest-sufficient-team](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1125-smallest-sufficient-team) |
+| [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
 | [1144-decrease-elements-to-make-array-zigzag](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1144-decrease-elements-to-make-array-zigzag) |
 | [1169-invalid-transactions](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1169-invalid-transactions) |
 | [1202-smallest-string-with-swaps](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1202-smallest-string-with-swaps) |
@@ -882,6 +884,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0996-number-of-squareful-arrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0996-number-of-squareful-arrays) |
 | [1025-divisor-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1025-divisor-game) |
 | [1093-statistics-from-a-large-sample](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1093-statistics-from-a-large-sample) |
+| [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
 | [1175-prime-arrangements](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1175-prime-arrangements) |
 | [1185-day-of-the-week](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1185-day-of-the-week) |
 | [1201-ugly-number-iii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1201-ugly-number-iii) |
@@ -1238,6 +1241,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0798-smallest-rotation-with-highest-score](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1094-car-pooling](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1094-car-pooling) |
+| [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
@@ -1389,6 +1393,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | ------- |
 | [0292-nim-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1025-divisor-game) |
+| [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
 | [1927-sum-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1927-sum-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -1471,6 +1476,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0292-nim-game) |
+| [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
 ## Nim Game
 |  |
 | ------- |
@@ -1673,4 +1679,8 @@ In this repository i will keep track record of my DSA questions that i have solv
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->
