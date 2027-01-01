@@ -496,6 +496,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1552-magnetic-force-between-two-balls](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1552-magnetic-force-between-two-balls) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1583-count-unhappy-friends](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1583-count-unhappy-friends) |
+| [1584-min-cost-to-connect-all-points](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1584-min-cost-to-connect-all-points) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1598-crawler-log-folder](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1598-crawler-log-folder) |
@@ -713,6 +714,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [1202-smallest-string-with-swaps](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1584-min-cost-to-connect-all-points](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2076-process-restricted-friend-requests) |
 | [3493-properties-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/3493-properties-graph) |
@@ -727,6 +729,7 @@ In this repository i will keep track record of my DSA questions that i have solv
 | [0797-all-paths-from-source-to-target](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0797-all-paths-from-source-to-target) |
 | [0886-possible-bipartition](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/0886-possible-bipartition) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1584-min-cost-to-connect-all-points](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1584-min-cost-to-connect-all-points) |
 | [1791-find-center-of-star-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/2076-process-restricted-friend-requests) |
@@ -1686,4 +1689,20 @@ In this repository i will keep track record of my DSA questions that i have solv
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1140-stone-game-ii) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/10palaksingh/DSA-Practice-Question-/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
